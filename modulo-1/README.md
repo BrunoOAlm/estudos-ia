@@ -3,7 +3,7 @@
 ## Exercícios
 **Fáceis**
 - [x] ~~01 · Idade em 2030: pede nome e idade e diz quantos anos a pessoa terá em 2030~~ ✅
-- [ ] 02 · Par ou ímpar, positivo ou negativo
+- [x] ~~02 · Par ou ímpar, positivo ou negativo~~✅
 - [ ] 03 · Média da faculdade: recebe as notas e diz se passou
 
 **Médios**
